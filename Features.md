@@ -28,6 +28,7 @@
 
 # Locations
 - Displays all spots that friends have visited, clicking on each location updates location on main map
+
 ![locations menu](https://cloud.githubusercontent.com/assets/20671893/20636828/7d72dd74-b318-11e6-99fd-26c5f90a2cb8.png)
 
 * [Features]()
