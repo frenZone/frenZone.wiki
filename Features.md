@@ -16,7 +16,7 @@
 - The bar at the top of the page is your navigation bar
 ![nav bar](https://cloud.githubusercontent.com/assets/20671893/20636789/c62f2848-b317-11e6-810a-ae71203206b7.png)
 
-* [Features]()
+* [Features](https://github.com/frenZone/frenZone/wiki/Navigation-Bar)
 
 # Side Bar
 
