@@ -6,7 +6,7 @@
 ![instagram auth](https://cloud.githubusercontent.com/assets/20671893/20636751/ca73f948-b316-11e6-987d-a0adc2fc1661.png)
 - if you do not have a Instagram account you can make one at https://www.instagram.com/
 
-# Home Page
+# Home Page/Map
 - Once you log-in, you will be greeted by the home page
 ![home page](https://cloud.githubusercontent.com/assets/20671893/20636808/3beee122-b318-11e6-8ac5-49a9c667f172.png)
 
@@ -18,17 +18,22 @@
 
 * [Features]()
 
-# Menu
+# Side Bar
+
+- Side Bar that displays trending places and locations that friends have visited
+
 ![friends menu](https://cloud.githubusercontent.com/assets/20671893/20636827/7b23e9b4-b318-11e6-997d-502411f729ab.png)
 
 * [Features]()
 
 # Locations
+- Displays all spots that friends have visited, clicking on each location updates location on main map
 ![locations menu](https://cloud.githubusercontent.com/assets/20671893/20636828/7d72dd74-b318-11e6-99fd-26c5f90a2cb8.png)
 
 * [Features]()
 
 # Trending Spots
+- Displays overall top 5 spots frequented and top 5 spots that friends have visited.
 ![top 5 trending spots](https://cloud.githubusercontent.com/assets/20671893/20636841/97c221da-b318-11e6-86ef-3ed39e25ec23.png)
 
 * [Features]()
