@@ -24,7 +24,7 @@
 
 ![friends menu](https://cloud.githubusercontent.com/assets/20671893/20636827/7b23e9b4-b318-11e6-997d-502411f729ab.png)
 
-* [Features]()
+* [Features](https://github.com/frenZone/frenZone/wiki/Side-Bar)
 
 # Locations
 - Displays all spots that friends have visited, clicking on each location updates location on main map
