@@ -8,16 +8,28 @@
 
 # Home Page
 - Once you log-in, you will be greeted by the home page
-![home page](https://cloud.githubusercontent.com/assets/20671893/20636772/6993302a-b317-11e6-9377-d7ed74c3f3c5.png)
+![home page](https://cloud.githubusercontent.com/assets/20671893/20636808/3beee122-b318-11e6-8ac5-49a9c667f172.png)
+
+* [Features]()
 
 # Navigation Bar
 - The bar at the top of the page is your navigation bar
 ![nav bar](https://cloud.githubusercontent.com/assets/20671893/20636789/c62f2848-b317-11e6-810a-ae71203206b7.png)
 
+* [Features]()
+
 # Menu
+![friends menu](https://cloud.githubusercontent.com/assets/20671893/20636827/7b23e9b4-b318-11e6-997d-502411f729ab.png)
+
+* [Features]()
 
 # Locations
+![locations menu](https://cloud.githubusercontent.com/assets/20671893/20636828/7d72dd74-b318-11e6-99fd-26c5f90a2cb8.png)
+
+* [Features]()
 
 # Trending Spots
+![top 5 trending spots](https://cloud.githubusercontent.com/assets/20671893/20636841/97c221da-b318-11e6-86ef-3ed39e25ec23.png)
 
+* [Features]()
 
