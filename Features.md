@@ -26,16 +26,5 @@
 
 * [Features](https://github.com/frenZone/frenZone/wiki/Side-Bar)
 
-# Locations
-- Displays all spots that friends have visited, clicking on each location updates location on main map
 
-![locations menu](https://cloud.githubusercontent.com/assets/20671893/20636828/7d72dd74-b318-11e6-99fd-26c5f90a2cb8.png)
-
-* [Features]()
-
-# Trending Spots
-- Displays overall top 5 spots frequented and top 5 spots that friends have visited.
-![top 5 trending spots](https://cloud.githubusercontent.com/assets/20671893/20636841/97c221da-b318-11e6-86ef-3ed39e25ec23.png)
-
-* [Features]()
 
