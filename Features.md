@@ -10,7 +10,7 @@
 - Once you log-in, you will be greeted by the home page
 ![home page](https://cloud.githubusercontent.com/assets/20671893/20636808/3beee122-b318-11e6-8ac5-49a9c667f172.png)
 
-* [Features]()
+* [Features](https://github.com/frenZone/frenZone/wiki/Map-Features)
 
 # Navigation Bar
 - The bar at the top of the page is your navigation bar
