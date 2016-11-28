@@ -10,7 +10,7 @@
 - In a separate terminal window, migrate database `sequelize db:migrate`
 - Initiate on `npm start`
 - Navigate to localhost:8080 in your browser to begin using frenzone
-- API hit occurs at `/api/write`
+- API hit occurs at `/api/write` and re-directs to default home page
 
 # Packages:
 
