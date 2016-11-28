@@ -7,6 +7,7 @@
 - Once downloaded, In your frenzone directory, type `psql`
 - Create a user with password `CREATE USER instauser WITH PASSWORD 'password';`
 - Create a database `CREATE DATABASE instadata WITH OWNER instauser;`
+- In a separate terminal window, migrate database `sequelize db:migrate`
 - Initiate on `npm start`
 - Navigate to localhost:8080 in your browser to begin using frenzone
 
